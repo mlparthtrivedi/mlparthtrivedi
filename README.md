@@ -10,12 +10,7 @@ My current focus is AI for e-commerce: search relevance and RAG, LLM product dat
 - **Integrations:** a two-way ERP integration for Nestlé Waters on Adobe Commerce Cloud, rolled out to 6 markets; marketplaces, feeds, shipping and payment APIs.
 - **Upgrades and migrations:** Magento 1 → 2 and Shopware → Magento, Magento and PHP upgrades, a live cutover in 32 minutes after 8 rehearsals.
 - **AI in delivery:** a project brain that keeps decisions and lessons across chats and tools, handovers between agents, approval gates, mistakes measured per prompt.
-- **AI in shops:** a DeepL translation extension with queue-based mass translation, LLM content pipelines with local models.
 
-## Open source
-
-- Magento core: [my pull requests to magento/magento2](https://github.com/magento/magento2/pulls?q=is%3Apr+author%3Amlparthtrivedi)
-- Hyvä: contributing on the Hyvä GitLab
 
 ## Certifications
 
