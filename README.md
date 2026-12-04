@@ -1,35 +1,26 @@
 ### Hi, I'm Parth
 
-I design how online shops connect with the systems that run the business, and keep them fast and up to date.
+Magento tech lead (11+ years e-commerce) who brings AI into real shop delivery: agents, project brains and AI-assisted upgrades, releases and audits.
 
-Nearly 12 years in software development, with 10+ years in Magento and Adobe Commerce. Since 2021, Tech Lead at a German Hyvä partner agency.
+My current focus is AI for e-commerce: search relevance and RAG, LLM product data enrichment with evals, AI visibility for shops, and shop agents for agentic commerce (MCP, UCP, ACP).
 
-## Architecture & Backend
+## What I work on
 
-- **ERP Integration:** Designed a two-way ERP integration for Nestlé Waters on Adobe Commerce Cloud (SOAP, ~50 operations, failed-order resend and retry), rolled out across 6 markets. Navision order export/import, ERP stock and price APIs, and scheduled product and price synchronisation.
-- **ERP Import Performance:** Optimised imports and indexing so large product catalogs can synchronise throughout the day while keeping the server and storefront responsive.
-- **Marketplaces & Feeds:** Amazon SP-API, eBay via M2E Pro, Galaxus, price-comparison feeds (idealo, billiger.de, Geizhals), and Google Shopping attributes.
-- **Shipping & Payments:** DHL label automation, checkout shipping APIs, Saferpay/Worldline, Mollie, Amazon Pay, leasing and hire-purchase payment integrations.
-- **Multi-Store Platforms:** B2B and B2C storefronts on a shared instance, token-based Hyvä multi-brand theme, and multi-country stores across DE, AT, CH, FR and PL.
-- **Replatforming & Upgrades:** Magento 1 → Magento 2 and Shopware → Magento migrations, Magento 2.4.x upgrades, a Hyvä relaunch delivered in approximately 4 months, and a 32-minute live cutover after 8 rehearsals.
-- **B2B & Automation:** Cart2Quote quotation workflows and n8n integrations for Magento-related back-office processes.
+- **Shop architecture:** Magento 2 / Adobe Commerce and Hyvä, B2B and B2C on one instance, multi-country stores.
+- **Integrations:** a two-way ERP integration for Nestlé Waters on Adobe Commerce Cloud, rolled out to 6 markets; marketplaces, feeds, shipping and payment APIs.
+- **Upgrades and migrations:** Magento 1 → 2 and Shopware → Magento, Magento and PHP upgrades, a live cutover in 32 minutes after 8 rehearsals.
+- **AI in delivery:** a project brain that keeps decisions and lessons across chats and tools, handovers between agents, approval gates, mistakes measured per prompt.
+- **AI in shops:** a DeepL translation extension with queue-based mass translation, LLM content pipelines with local models.
 
-## AI in My Work
+## Open source
 
-- Led the development of a DeepL machine-translation extension for Magento with queue-based mass translation.
-- Designed AI content pipelines involving crawling, LLM-based rewriting with local models and batch processing.
-- Built AI-assisted delivery workflows using Claude Code and project knowledge bases to accelerate upgrades and onboarding.
-- Currently building AI solutions for e-commerce, including semantic search, product-data enrichment and search-quality measurement.
-
-## Leadership & Ownership
-
-I take ownership of technical decisions, architecture, estimates and code reviews. I work directly with merchants and their IT teams, translating business requirements into practical technical solutions.
+- Magento core: [my pull requests to magento/magento2](https://github.com/magento/magento2/pulls?q=is%3Apr+author%3Amlparthtrivedi)
+- Hyvä: contributing on the Hyvä GitLab
 
 ## Certifications
 
-- Adobe Commerce Developer
-- Hyvä Certified Associate Developer
+Adobe Certified Commerce Developer · Hyvä Certified Associate Developer
 
-**Areas of interest:** Magento · Adobe Commerce · Hyvä · PHP · ERP Integration · System Architecture · Performance Optimisation · AI in E-commerce
+## Find me
 
----
+[LinkedIn](https://www.linkedin.com/in/parthtrivedi-/) · [dev.to](https://dev.to/mlparthtrivedi) · [XING](https://www.xing.com/profile/Parth_Trivedi3)
